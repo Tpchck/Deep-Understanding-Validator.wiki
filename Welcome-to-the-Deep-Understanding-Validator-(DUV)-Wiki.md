@@ -1,9 +1,9 @@
-Welcome to the official documentation hub for the Deep Understanding Validator. This wiki is designed to serve as the central source of truth for the project's roadmap, architectural decisions, and development status.
+# Welcome to the official documentation hub for the Deep Understanding Validator. This wiki is designed to serve as the central source of truth for the project's roadmap, architectural decisions, and development status.
 
-🎯 Vision & Purpose
+### Vision & Purpose
 The Deep Understanding Validator was created to solve a fundamental problem in software education and code review: differentiating between surface-level syntax recall and genuine, deep comprehension. By leveraging the power of AI to analyze code and generate challenging, context-aware questions, DUV forces developers to engage with the hidden mechanics, edge cases, and architectural trade-offs of their code.
 
-🚀 Current Status
+### Current Status
 Status: Active Development / MVP
 
 The project currently has a fully functioning Minimum Viable Product (MVP) featuring:
